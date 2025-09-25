@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>To Do List Pro</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+  <!-- Authentication Section -->
+  <div class="container" id="auth-container">
+    <h1 id="auth-title">تسجيل الدخول</h1>
+    <form id="login-form" aria-labelledby="auth-title">
+      <div class="form-group">
+        <label for="username">اسم المستخدم</label>
+        <input id="username" type="text" placeholder="أدخل اسم المستخدم" required aria-required="true">
+      </div>
+      <div class="form-group">
+        <label for="password">كلمة المرور</label>
+        <input id="password" type="password" placeholder="أدخل كلمة المرور" required aria-required="true">
+      </div>
+      <button type="submit" aria-label="تسجيل الدخول أو التسجيل"><i class="fas fa-sign-in-alt"></i> دخول</button>
+      <div id="auth-message" class="message" role="alert"></div>
+    </form>
+    <p>أو <a href="#" id="switch-to-register" aria-label="التبديل إلى التسجيل">تسجيل مستخدم جديد</a></p>
+  </div>
+
+  <!-- Todo List Section -->
+  <div class="container" id="todo-container" style="display: none;">
+    <div class="header">
+      <h1>قائمة المهام</h1>
+      <button id="logout-btn" aria-label="تسجيل الخروج"><i class="fas fa-sign-out-alt"></i> تسجيل الخروج</button>
+    </div>
+    <div id="welcome-message" class="message" role="status"></div>
+
+    <form id="search-form" aria-labelledby="search-title">
+      <div class="form-group search-group">
+        <label for="search-input" id="search-title">ابحث عن مهمة</label>
+        <div class="search-wrapper">
+          <input id="search-input" type="text" placeholder="ابحث في المهام..." aria-label="ابحث عن مهمة">
+          <button type="button" id="clear-search" aria-label="مسح البحث"><i class="fas fa-times"></i></button>
+        </div>
+      </div>
+    </form>
+
+    <form id="todo-form" aria-labelledby="todo-title">
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="todo-input" id="todo-title">مهمة جديدة</label>
+          <input id="todo-input" type="text" placeholder="اكتب مهمة جديدة" required aria-required="true">
+        </div>
+        <div class="form-group">
+          <label for="due-date">تاريخ الاستحقاق</label>
+          <input id="due-date" type="date" aria-label="تاريخ الاستحقاق">
+        </div>
+        <div class="form-group">
+          <label for="priority">الأولوية</label>
+          <select id="priority" aria-label="اختيار أولوية المهمة">
+            <option value="low">منخفض</option>
+            <option value="medium" selected>متوسط</option>
+            <option value="high">عالي</option>
+          </select>
+        </div>
+        <button type="submit" aria-label="إضافة مهمة"><i class="fas fa-plus"></i> أضف</button>
+      </div>
+      <div id="todo-message" class="message" role="alert"></div>
+    </form>
+
+    <section aria-labelledby="todo-list-title">
+      <h2 id="todo-list-title" class="visually-hidden">قائمة المهام</h2>
+      <ul id="todo-list" aria-live="polite"></ul>
+    </section>
+  </div>
+
+<script src="https://cdn.jsdelivr.net/npm/date-fns@2.30.0/dist/date-fns.min.js"></script>
+<script src="app.js"></script>
+  <script src="auth.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
