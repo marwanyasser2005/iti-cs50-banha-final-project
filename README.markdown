@@ -113,8 +113,8 @@ todo-app-static/
 
 ## 👤 المطور
 - **Marwan Abdelghaffar**
-- [GitHub](https://github.com/YOUR_USERNAME)
-- [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN)
+- [GitHub](https://github.com/marwanyasser2005)
+- [LinkedIn](https://www.linkedin.com/in/marwan-abdelghaffar/)
 
 ---
 
