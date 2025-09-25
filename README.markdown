@@ -97,12 +97,11 @@ todo-app-static/
 
 ## 📸 لقطات شاشة
 ### واجهة تسجيل الدخول
-![Login](screenshots/login.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c439d8ed-1cc7-418e-92d3-f92e2390f201" />
 
 ### واجهة المهام
-![Todos](screenshots/todos.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e4ed5935-a5a8-4e4a-8ef5-c3727d47fa24" />
 
-> **ملاحظة**: أضف لقطات الشاشة إلى مجلد `screenshots/` في المستودع لعرضها على GitHub.
 
 ---
 
@@ -113,7 +112,7 @@ todo-app-static/
 ---
 
 ## 👤 المطور
-- **مروان ياسر**
+- **Marwan Abdelghaffar**
 - [GitHub](https://github.com/YOUR_USERNAME)
 - [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN)
 
